@@ -1,0 +1,170 @@
+[
+  {
+    "sku": "TC",
+    "name": "TimberCoffee",
+    "price": 29.99,
+    "dimensions_in": [
+      48.0,
+      24.0,
+      18.0
+    ],
+    "description": "Maple coffee table with matte-black steel frame and removable lower mesh shelf.",
+    "status": "Coming soon",
+    "release_phase": 1,
+    "purchase_enabled": false
+  },
+  {
+    "sku": "DN-O",
+    "name": "Desk Narrow Open",
+    "price": 19.99,
+    "dimensions_in": [
+      24.0,
+      24.0,
+      36.0
+    ],
+    "description": "Floor-standing modular storage with open shelving.",
+    "status": "Coming soon",
+    "release_phase": 1,
+    "purchase_enabled": false
+  },
+  {
+    "sku": "DW-O",
+    "name": "Desk Wide Open",
+    "price": 24.99,
+    "dimensions_in": [
+      48.0,
+      24.0,
+      36.0
+    ],
+    "description": "Floor-standing modular storage with open shelving.",
+    "status": "Coming soon",
+    "release_phase": 1,
+    "purchase_enabled": false
+  },
+  {
+    "sku": "DN-E",
+    "name": "Desk Narrow Enclosed",
+    "price": 24.99,
+    "dimensions_in": [
+      24.0,
+      24.0,
+      36.0
+    ],
+    "description": "Floor-standing modular storage with enclosed doors.",
+    "status": "Coming soon",
+    "release_phase": 2,
+    "purchase_enabled": false
+  },
+  {
+    "sku": "DW-E",
+    "name": "Desk Wide Enclosed",
+    "price": 29.99,
+    "dimensions_in": [
+      48.0,
+      24.0,
+      36.0
+    ],
+    "description": "Floor-standing modular storage with enclosed doors.",
+    "status": "Coming soon",
+    "release_phase": 2,
+    "purchase_enabled": false
+  },
+  {
+    "sku": "TN-O",
+    "name": "Tall Narrow Open",
+    "price": 24.99,
+    "dimensions_in": [
+      24.0,
+      18.0,
+      84.0
+    ],
+    "description": "Floor-standing modular storage with open shelving.",
+    "status": "Coming soon",
+    "release_phase": 3,
+    "purchase_enabled": false
+  },
+  {
+    "sku": "TW-O",
+    "name": "Tall Wide Open",
+    "price": 29.99,
+    "dimensions_in": [
+      48.0,
+      18.0,
+      84.0
+    ],
+    "description": "Floor-standing modular storage with open shelving.",
+    "status": "Coming soon",
+    "release_phase": 3,
+    "purchase_enabled": false
+  },
+  {
+    "sku": "TN-E",
+    "name": "Tall Narrow Enclosed",
+    "price": 29.99,
+    "dimensions_in": [
+      24.0,
+      18.0,
+      84.0
+    ],
+    "description": "Floor-standing modular storage with enclosed doors.",
+    "status": "Coming soon",
+    "release_phase": 3,
+    "purchase_enabled": false
+  },
+  {
+    "sku": "TW-E",
+    "name": "Tall Wide Enclosed",
+    "price": 34.99,
+    "dimensions_in": [
+      48.0,
+      18.0,
+      84.0
+    ],
+    "description": "Floor-standing modular storage with enclosed doors.",
+    "status": "Coming soon",
+    "release_phase": 3,
+    "purchase_enabled": false
+  },
+  {
+    "sku": "WN-E",
+    "name": "Wall Narrow Enclosed",
+    "price": 19.99,
+    "dimensions_in": [
+      24.0,
+      14.0,
+      30.0
+    ],
+    "description": "Wall-mounted enclosed cabinet; mounting design under review.",
+    "status": "Coming soon",
+    "release_phase": 4,
+    "purchase_enabled": false
+  },
+  {
+    "sku": "WW-E",
+    "name": "Wall Wide Enclosed",
+    "price": 24.99,
+    "dimensions_in": [
+      48.0,
+      14.0,
+      30.0
+    ],
+    "description": "Wall-mounted enclosed cabinet; mounting design under review.",
+    "status": "Coming soon",
+    "release_phase": 4,
+    "purchase_enabled": false
+  },
+  {
+    "sku": "BD",
+    "name": "BeaverDam Core (welded)",
+    "price": 39.99,
+    "dimensions_in": [
+      72.0,
+      30.0,
+      36.0
+    ],
+    "description": "Welded assembly workstation with five drawers, right-side cabinet and maple worktop.",
+    "status": "Coming soon",
+    "release_phase": 5,
+    "purchase_enabled": false
+  }
+]
